@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta name="description" content="{% block meta_description %}Nexora Studio builds premium digital experiences for modern brands.{% endblock %}" />
+
+  <title>{% block title %}Nexora Studio{% endblock %}</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" 
+    rel="stylesheet"
+  >
+
+  <!-- Common CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}">
+
+  <!-- Page Specific CSS -->
+  {% block style %}{% endblock %}
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a class="brand" href="{{ url_for('home') }}" aria-label="Nexora Studio Home">
+        <span class="brand-mark">N</span>
+        <span class="brand-text">Nexora</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li>
+            <a 
+              href="{{ url_for('home') }}"
+              class="{% if request.endpoint == 'home' %}active{% endif %}"
+            >
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a 
+              href="{{ url_for('about') }}"
+              class="{% if request.endpoint == 'about' %}active{% endif %}"
+            >
+              About
+            </a>
+          </li>
+
+          <li>
+            <a 
+              href="{{ url_for('services') }}"
+              class="{% if request.endpoint == 'services' %}active{% endif %}"
+            >
+              Services
+            </a>
+          </li>
+
+          <li>
+            <a 
+              href="{{ url_for('portfolio') }}"
+              class="{% if request.endpoint == 'portfolio' %}active{% endif %}"
+            >
+              Portfolio
+            </a>
+          </li>
+
+          <li>
+            <a 
+              href="{{ url_for('contact') }}"
+              class="{% if request.endpoint == 'contact' %}active{% endif %}"
+            >
+              Contact
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <a class="header-cta" href="{{ url_for('contact') }}">
+        Start Project
+      </a>
+
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <a class="brand footer-logo" href="{{ url_for('home') }}">
+          <span class="brand-mark">N</span>
+          <span class="brand-text">Nexora</span>
+        </a>
+
+        <p>
+          We craft elegant websites, digital products, and brand experiences
+          for startups and modern businesses.
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Company</h4>
+        <a href="{{ url_for('about') }}">About</a>
+        <a href="{{ url_for('services') }}">Services</a>
+        <a href="{{ url_for('portfolio') }}">Portfolio</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Contact</h4>
+        <a href="{{ url_for('contact') }}">Start a Project</a>
+        <a href="mailto:hello@nexora.com">hello@nexora.com</a>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Nexora Studio. All rights reserved.</p>
+      <p>Built with precision and creativity.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

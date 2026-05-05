@@ -1,0 +1,290 @@
+{% extends 'base.html' %} {% block title %} Portfolio | Nexora Studio {%
+endblock %} {% block style %}
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/portfolio.css') }}"
+/>
+{% endblock %} {% block content %}
+
+<section class="portfolio-hero section">
+  <div class="container portfolio-hero-grid">
+    <div>
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Selected work
+      </div>
+
+      <h1 class="portfolio-title">Digital experiences with premium energy.</h1>
+
+      <p class="portfolio-lead">
+        A showcase of modern website concepts for technology, finance,
+        lifestyle, consulting, and creative brands.
+      </p>
+    </div>
+
+    <div class="portfolio-summary-card card">
+      <span>Portfolio focus</span>
+
+      <h3>
+        Strategic layouts, elegant UI systems, and conversion-focused sections.
+      </h3>
+
+      <p>
+        Each concept is crafted to feel modern, trustworthy, responsive, and
+        visually memorable.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio-featured section-sm">
+  <div class="container">
+    <div class="featured-project card">
+      <div class="featured-image">
+        <img
+          src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
+          alt="FinEdge Dashboard finance analytics interface"
+        />
+      </div>
+
+      <div class="featured-content">
+        <span class="eyebrow">Featured project</span>
+
+        <h2>FinEdge Dashboard</h2>
+
+        <p>
+          A modern finance analytics interface with clean data cards, premium
+          dark UI, and a strong dashboard experience built for clarity.
+        </p>
+
+        <div class="tag-row">
+          <span class="tag">Dashboard</span>
+          <span class="tag">Fintech</span>
+          <span class="tag">Analytics</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio-work section-sm">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">
+        <span class="eyebrow-dot"></span> Case study concepts</span
+      >
+
+      <h2 class="section-title">Premium layouts across multiple industries.</h2>
+
+      <p class="section-text">
+        These concepts show how Nexora designs different digital experiences
+        while keeping every layout clean, strategic, and memorable.
+      </p>
+    </div>
+
+    <div class="portfolio-filters">
+      <button type="button" class="filter-btn active">All</button>
+      <button type="button" class="filter-btn">SaaS</button>
+      <button type="button" class="filter-btn">Agency</button>
+      <button type="button" class="filter-btn">Luxury</button>
+      <button type="button" class="filter-btn">Consulting</button>
+    </div>
+
+    <div class="portfolio-grid">
+      <article class="portfolio-card">
+        <a href="#" class="project-image">
+          <img
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"
+            alt="Elevate Agency workspace website concept"
+          />
+        </a>
+
+        <div class="project-body">
+          <div class="project-meta">
+            <span>Agency Website</span>
+            <span>2026</span>
+          </div>
+
+          <h3>Elevate Agency</h3>
+
+          <p>
+            A conversion-focused agency website with bold storytelling and
+            strong service sections.
+          </p>
+
+          <div class="tag-row">
+            <span class="tag">Agency</span>
+            <span class="tag">Website</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card">
+        <a href="#" class="project-image">
+          <img
+            src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80"
+            alt="Nova SaaS abstract product website concept"
+          />
+        </a>
+
+        <div class="project-body">
+          <div class="project-meta">
+            <span>SaaS Landing</span>
+            <span>2026</span>
+          </div>
+
+          <h3>Nova SaaS</h3>
+
+          <p>
+            A polished SaaS landing page concept designed around clarity,
+            benefits, and product value.
+          </p>
+
+          <div class="tag-row">
+            <span class="tag">SaaS</span>
+            <span class="tag">Landing</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card">
+        <a href="#" class="project-image">
+          <img
+            src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80"
+            alt="Arc Studio architecture portfolio concept"
+          />
+        </a>
+
+        <div class="project-body">
+          <div class="project-meta">
+            <span>Architecture</span>
+            <span>2026</span>
+          </div>
+
+          <h3>Arc Studio</h3>
+
+          <p>
+            A premium architecture portfolio layout with strong visuals, minimal
+            content, and refined spacing.
+          </p>
+
+          <div class="tag-row">
+            <span class="tag">Portfolio</span>
+            <span class="tag">Luxury</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card">
+        <a href="#" class="project-image">
+          <img
+            src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=900&q=80"
+            alt="Scale Consulting corporate website concept"
+          />
+        </a>
+
+        <div class="project-body">
+          <div class="project-meta">
+            <span>Consulting</span>
+            <span>2026</span>
+          </div>
+
+          <h3>Scale Consulting</h3>
+
+          <p>
+            A trusted consulting website concept built for high-ticket business
+            services and expert positioning.
+          </p>
+
+          <div class="tag-row">
+            <span class="tag">Consulting</span>
+            <span class="tag">Corporate</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card">
+        <a href="#" class="project-image">
+          <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80"
+            alt="Luxe Living lifestyle brand website concept"
+          />
+        </a>
+
+        <div class="project-body">
+          <div class="project-meta">
+            <span>Lifestyle Brand</span>
+            <span>2026</span>
+          </div>
+
+          <h3>Luxe Living</h3>
+
+          <p>
+            A lifestyle brand website with editorial sections, elegant imagery,
+            and premium visual hierarchy.
+          </p>
+
+          <div class="tag-row">
+            <span class="tag">Lifestyle</span>
+            <span class="tag">Brand</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card">
+        <a href="#" class="project-image">
+          <img
+            src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80"
+            alt="Vertex Studio creative business website concept"
+          />
+        </a>
+
+        <div class="project-body">
+          <div class="project-meta">
+            <span>Creative Studio</span>
+            <span>2026</span>
+          </div>
+
+          <h3>Vertex Studio</h3>
+
+          <p>
+            A creative studio website concept with bold positioning, polished
+            service cards, and confident messaging.
+          </p>
+
+          <div class="tag-row">
+            <span class="tag">Creative</span>
+            <span class="tag">Studio</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio-cta section-sm">
+  <div class="container">
+    <div class="cta-card card">
+      <div>
+        <span class="eyebrow">
+          <span class="eyebrow-dot"></span> Need a premium website?</span
+        >
+
+        <h2>
+          Let’s design a digital experience that makes your brand feel trusted.
+        </h2>
+
+        <p>
+          From landing pages to full business websites, we can help you shape a
+          polished frontend experience that looks sharp and converts better.
+        </p>
+      </div>
+
+      <a href="{{ url_for('contact') }}" class="btn btn-primary">
+        Start Project
+      </a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,216 @@
+{% extends 'base.html' %} {% block title %} Home | Nexora Studio {% endblock %}
+{% block style %}
+<link
+  rel="stylesheet"
+  href="{{ url_for('static', filename='css/home.css') }}"
+/>
+{% endblock %} {% block content %}
+
+<section class="home-hero section">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Premium UI design studio
+      </div>
+
+      <h1 class="hero-title">
+        Build a brand that feels
+        <span class="gradient-text">expensive.</span>
+      </h1>
+
+      <p class="hero-lead">
+        We craft modern websites, digital products, and visual systems for
+        ambitious businesses that want to look trusted, sharp, and
+        conversion-focused.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ url_for('portfolio') }}">
+          View Work
+        </a>
+
+        <a class="btn btn-secondary" href="{{ url_for('services') }}">
+          Explore Services
+        </a>
+      </div>
+
+      <div class="hero-proof">
+        <div>
+          <strong>38+</strong>
+          <span>Premium projects</span>
+        </div>
+
+        <div>
+          <strong>4.9/5</strong>
+          <span>Client rating</span>
+        </div>
+
+        <div>
+          <strong>12 days</strong>
+          <span>Typical launch</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="visual-card">
+        <div class="mock-window">
+          <div class="window-top">
+            <div class="window-dots">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <span class="window-label">Nexora dashboard</span>
+          </div>
+
+          <div class="dashboard-preview">
+            <div class="dashboard-main">
+              <span class="mini-label">Brand performance</span>
+              <strong>240%</strong>
+              <p>Average engagement lift</p>
+            </div>
+
+            <div class="metric-grid">
+              <div class="metric">
+                <strong>38</strong>
+                <span>Projects shipped</span>
+              </div>
+
+              <div class="metric">
+                <strong>4.9</strong>
+                <span>Satisfaction score</span>
+              </div>
+
+              <div class="metric">
+                <strong>12d</strong>
+                <span>Landing page launch</span>
+              </div>
+
+              <div class="metric">
+                <strong>99%</strong>
+                <span>Responsive quality</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="floating-card floating-top">
+          <span>Conversion Focus</span>
+          <strong>Clear CTA flow</strong>
+        </div>
+
+        <div class="floating-card floating-bottom">
+          <span>Design Quality</span>
+          <strong>Premium UI system</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-services section-sm">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Why brands choose us</span
+      >
+
+      <h2 class="section-title">Design that turns attention into action.</h2>
+
+      <p class="section-text">
+        Every section is planned for clarity, credibility, and conversion. We
+        design websites that look premium and communicate value quickly.
+      </p>
+    </div>
+
+    <div class="feature-grid">
+      <article class="feature-card">
+        <div class="feature-icon">✦</div>
+
+        <h3>Modern Visual Identity</h3>
+
+        <p>
+          Premium layouts, strong spacing, elegant typography, and brand-focused
+          design direction.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-icon">⚡</div>
+
+        <h3>Fast Frontend Builds</h3>
+
+        <p>
+          Clean HTML and CSS structure that is responsive, lightweight, and
+          simple to customize.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-icon">◎</div>
+
+        <h3>Conversion Strategy</h3>
+
+        <p>
+          Sections designed around trust, benefits, proof, and clear calls to
+          action.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="home-stats section-sm">
+  <div class="container stats-strip">
+    <div class="stat-box">
+      <strong>8+</strong>
+      <span>Years Experience</span>
+    </div>
+
+    <div class="stat-box">
+      <strong>120+</strong>
+      <span>Pages Designed</span>
+    </div>
+
+    <div class="stat-box">
+      <strong>30+</strong>
+      <span>Happy Clients</span>
+    </div>
+
+    <div class="stat-box">
+      <strong>99%</strong>
+      <span>Responsive Layouts</span>
+    </div>
+  </div>
+</section>
+
+<section class="home-cta section-sm">
+  <div class="container">
+    <div class="cta-card card">
+      <div>
+        <span class="eyebrow">
+          <span class="eyebrow-dot"></span> Ready to upgrade?</span
+        >
+
+        <h2>
+          Let’s make your website feel sharper, clearer, and more premium.
+        </h2>
+
+        <p>
+          Whether you need a landing page, business website, or frontend
+          redesign, Nexora can help you create a polished digital presence.
+        </p>
+      </div>
+
+      <a href="{{ url_for('contact') }}" class="btn btn-primary">
+        Start Project
+      </a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

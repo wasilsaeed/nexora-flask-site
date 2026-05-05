@@ -1,0 +1,162 @@
+{% extends 'base.html' %}
+
+{% block title %}
+  Contact | Nexora Studio
+{% endblock %}
+
+{% block style %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/contact.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<section class="contact-hero section">
+  <div class="container contact-grid">
+
+    <div class="contact-content">
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Contact us
+      </div>
+
+      <h1 class="contact-title">
+        Let’s create something premium together.
+      </h1>
+
+      <p class="contact-lead">
+        Tell us about your website, brand, or frontend project. We will help you
+        shape it into a clean, modern digital experience.
+      </p>
+
+      <div class="contact-list">
+
+        <div class="contact-item">
+          <div class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200ZM160-640v-80 480-400Z"/></svg></div>
+          <div>
+            <h3>Email</h3>
+            <a href="mailto:hello@nexorastudio.com">
+              hello@nexorastudio.com
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M536.5-503.5Q560-527 560-560t-23.5-56.5Q513-640 480-640t-56.5 23.5Q400-593 400-560t23.5 56.5Q447-480 480-480t56.5-23.5ZM480-186q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 106Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z"/></svg></div>
+          <div>
+            <h3>Location</h3>
+            <p>Remote studio serving global clients</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M80-80v-720q0-33 23.5-56.5T160-880h640q33 0 56.5 23.5T880-800v240h-80v-240H160v525l46-45h394v80H240L80-80Zm80-240v-480 480ZM760-40v-200h-80v-240h200l-68 160h88L760-40Z"/></svg></div>
+          <div>
+            <h3>Response</h3>
+            <p>Usually within one business day</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="contact-form-card card">
+      <form action="#" method="post" class="contact-form">
+
+        <div class="form-header">
+          <h2>Start your project</h2>
+          <p>Fill out the form and we will get back to you soon.</p>
+        </div>
+
+        <div class="input-row">
+          <div class="form-group">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" placeholder="John Carter" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="john@example.com" required>
+          </div>
+        </div>
+
+        <div class="input-row">
+          <div class="form-group">
+            <label for="company">Company name</label>
+            <input id="company" name="company" type="text" placeholder="Your company">
+          </div>
+
+          <div class="form-group">
+            <label for="project">Project type</label>
+            <select id="project" name="project_type" required>
+              <option value="">Select project type</option>
+              <option value="landing-page">Landing Page</option>
+              <option value="business-website">Business Website</option>
+              <option value="portfolio-website">Portfolio Website</option>
+              <option value="frontend-redesign">Frontend Redesign</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="budget">Estimated budget</label>
+          <select id="budget" name="budget">
+            <option value="">Select budget range</option>
+            <option value="500-1000">$500 - $1,000</option>
+            <option value="1000-3000">$1,000 - $3,000</option>
+            <option value="3000-5000">$3,000 - $5,000</option>
+            <option value="5000-plus">$5,000+</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Project details</label>
+          <textarea 
+            id="message" 
+            name="message" 
+            placeholder="Tell us about your goals, pages, timeline, and design direction..."
+            required
+          ></textarea>
+        </div>
+
+        <button class="btn btn-primary form-btn" type="submit">
+          Send Message
+        </button>
+
+        <p class="form-note">
+          By submitting this form, you agree to be contacted about your project.
+        </p>
+
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact-trust section-sm">
+  <div class="container trust-grid">
+
+    <div class="trust-card">
+      <h3>Strategy first</h3>
+      <p>
+        We understand your business goals before designing the interface.
+      </p>
+    </div>
+
+    <div class="trust-card">
+      <h3>Clean process</h3>
+      <p>
+        You get clear communication, structured milestones, and polished delivery.
+      </p>
+    </div>
+
+    <div class="trust-card">
+      <h3>Premium execution</h3>
+      <p>
+        Every detail is crafted with strong spacing, typography, and responsive design.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}

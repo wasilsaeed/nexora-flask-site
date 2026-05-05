@@ -1,0 +1,184 @@
+{% extends 'base.html' %}
+
+{% block title %}
+  About | Nexora Studio
+{% endblock %}
+
+{% block style %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<section class="about-hero section">
+  <div class="container about-hero-grid">
+
+    <div class="about-hero-content">
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        About our studio
+      </div>
+
+      <h1 class="about-title">
+        We design with strategy, taste, and precision.
+      </h1>
+
+      <p class="about-lead">
+        Nexora is a creative frontend studio helping startups, agencies, and
+        service businesses create premium digital experiences that feel clear,
+        confident, and memorable.
+      </p>
+    </div>
+
+    <div class="about-visual">
+      <div class="about-image-card">
+        <img height="100%"
+  src="{{ url_for('static', filename='img/about-hero.png') }}" 
+  alt="Hero image"
+>
+        <div class="about-image-glow"></div>
+
+        <div class="about-metric-card metric-top">
+          <h3>120+</h3>
+          <p>Projects delivered</p>
+        </div>
+
+        <div class="about-metric-card metric-bottom">
+          <h3>98%</h3>
+          <p>Client satisfaction</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about-philosophy section-sm">
+  <div class="container about-content-grid">
+
+    <div class="philosophy-card card">
+      <span class="eyebrow">        <span class="eyebrow-dot"></span>
+Our philosophy</span>
+
+      <h2>
+        Premium design is not about adding more.
+        It is about removing confusion.
+      </h2>
+
+      <p>
+        Every layout, section, color, and interaction should have a clear
+        purpose. We focus on visual clarity, strong messaging, and frontend
+        execution that feels polished across every device.
+      </p>
+
+      <ul class="feature-list">
+        <li>Strong hierarchy that guides visitors naturally</li>
+        <li>Clean spacing and responsive layouts for every device</li>
+        <li>Brand language that feels consistent and trustworthy</li>
+        <li>Frontend code that is simple to maintain and scale</li>
+      </ul>
+    </div>
+
+    <div class="process-card">
+      <div class="process-item">
+        <span>01</span>
+        <div>
+          <h3>Discovery</h3>
+          <p>
+            We understand your offer, audience, competitors, and business goals.
+          </p>
+        </div>
+      </div>
+
+      <div class="process-item">
+        <span>02</span>
+        <div>
+          <h3>Direction</h3>
+          <p>
+            We define the visual mood, content structure, and user journey.
+          </p>
+        </div>
+      </div>
+
+      <div class="process-item">
+        <span>03</span>
+        <div>
+          <h3>Execution</h3>
+          <p>
+            We build elegant pages with clean HTML and CSS, ready for real use.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about-values section-sm">
+  <div class="container">
+
+    <div class="section-header">
+      <span class="eyebrow">        <span class="eyebrow-dot"></span>
+What makes us different</span>
+
+      <h2 class="section-title">
+        Design decisions backed by business thinking.
+      </h2>
+
+      <p class="section-text">
+        We do not only make pages look good. We create digital experiences that
+        explain your value clearly and help users take action.
+      </p>
+    </div>
+
+    <div class="values-grid">
+      <div class="value-card">
+        <h3>Clarity First</h3>
+        <p>
+          We remove noise and make your message easy to understand.
+        </p>
+      </div>
+
+      <div class="value-card">
+        <h3>Premium Feel</h3>
+        <p>
+          We use elegant spacing, typography, contrast, and layout rhythm.
+        </p>
+      </div>
+
+      <div class="value-card">
+        <h3>Clean Frontend</h3>
+        <p>
+          We write simple, reusable, and maintainable HTML and CSS.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about-cta section-sm">
+  <div class="container">
+    <div class="cta-card card">
+      <div>
+        <span class="eyebrow">        <span class="eyebrow-dot"></span>
+Ready to build?</span>
+
+        <h2>
+          Let us turn your idea into a premium digital experience.
+        </h2>
+
+        <p>
+          Share your project goals and we will help you shape the right website
+          direction.
+        </p>
+      </div>
+
+      <a href="{{ url_for('contact') }}" class="btn btn-primary">
+        Start Project
+      </a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
